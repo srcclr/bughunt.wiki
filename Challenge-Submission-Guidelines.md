@@ -12,8 +12,14 @@ There's a range. For an easy challenge, it should take at least 10 - 20 minutes 
 ## Language
 Popular languages are preferable, but we can make exceptions to this if you think your idea is cool.
 
+## Requirements
+
+* Code must be MIT licensed
+* Include the line number or contiguous block of line numbers that contain the bug
+* Include a `README.md` which describes how to build and run the app, if possible
+
 ## How to Submit
 E-mail the challenge to [bughunt@srcclr.com](bughunt@srcclr.com). It can be a secret gist, compressed archive, pastebin link, steganographically encoded in an image, etc.
 
-## Rewards!
+# Rewards!
 Besides the warm, tingly feeling of having contributed to a fun challenge which has the goal of improving the skill of developers, we'll also give you a shout out on Twitter when we start the challenge.
