@@ -14,7 +14,7 @@ Popular languages are preferable, but we can make exceptions to this if you thin
 
 ## Requirements
 
-* Code must be MIT licensed
+* Code must be MIT licensed, either include a `LICENSE.md` or the MIT license in the code.
 * Include the line number or contiguous block of line numbers that contain the bug
 * Include a `README.md` which describes how to build and run the app, if possible
 
