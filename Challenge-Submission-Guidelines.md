@@ -21,5 +21,9 @@ Popular languages are preferable, but we can make exceptions to this if you thin
 ## How to Submit
 E-mail the challenge to [bughunt@srcclr.com](bughunt@srcclr.com). It can be a secret gist, compressed archive, pastebin link, steganographically encoded in an image, etc.
 
-# Rewards!
-Besides the warm, tingly feeling of having contributed to a fun challenge which has the goal of improving the skill of developers, we'll also give you a shout out on Twitter when we start the challenge.
+### Rewards!
+First, you get the warm, tingly feeling of having contributed to a fun challenge which has the goal of improving the skill of developers and thus the security of software in general.
+
+When you submit, include your address and t-shirt size if you'd like a free t-shirt. Who doesn't love free t-shirts?
+
+Also, let us know your GitHub and / or Twitter handle so we can give you credit. Since this is security, some of you are probably paranoid and want to remain anonymous. That's OK too. Just let us know.
