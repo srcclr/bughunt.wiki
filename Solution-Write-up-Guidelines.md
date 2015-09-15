@@ -7,9 +7,15 @@ At the end of each challenge cycle, we'll post the final results and scores alon
 Below are some simple guidelines for how to format and submit the write-up.
 
 ## Format
-The write-up should be a 1 - 3 paragraphs explaining the nature of the bug, what sorts of vulnerabilities it exposes, if any, and how it should be fixed.
+The write-up should be a 1 - 3 paragraphs explaining:
+* how the bug works
+* what vulnerabilities it exposes, if any
+* how it should be fixed
+* anything else you think is interesting
 
 If possible, write it in markdown. Don't worry if it doesn't look pretty. We can help with that.
 
 ## Submit
-Just e-mail it to [bughunt@srcclr.com](bughunt@srcclr.com)
+E-mail it to [bughunt@srcclr.com](bughunt@srcclr.com). It can be in the body of the message or a link to a gist.
+
+Also, let us know your GitHub and / or Twitter handle so we can credit you in the write-up. For those of you with tinfoil hats, let us know if you'd like to remain anonymous.
